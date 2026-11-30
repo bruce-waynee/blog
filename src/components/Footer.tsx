@@ -10,7 +10,7 @@ export function Footer() {
           >
             Source
           </a> */}
-          <span>23.01.2026</span>
+          <span>23.02.2026</span>
         </div>
       </footer>
     );
