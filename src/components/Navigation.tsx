@@ -11,7 +11,7 @@ export function Navigation() {
         
         <nav className="flex items-center space-x-1">
           {/* <LinkedInButton /> */}
-          <GitHubButton />
+          {/* <GitHubButton /> */}
           <ThemeToggle />
         </nav>
    
