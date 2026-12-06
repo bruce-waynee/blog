@@ -1,26 +1,16 @@
-# React Vite App
+# about-me
 
-This is a simple React application built using [Vite](https://vitejs.dev/), a fast frontend build tool.
+The source of [heymousa.dev](https://heymousa.dev), built with [Next.js](https://nextjs.org) and MDX.
 
-## 🛠️ Setup
-
-1. **Clone the repository:**
-
-
-```bash
-git clone https://github.com/bruce-waynee/about-me.git
-```
-
-2. **Install dependencies**
-
-You can use one of them `npm`, `yarn`, `pnpm`, `bun`, Example using `npm`:
+## Development
 
 ```bash
 npm install
-```
-
-3.  **Run the development server**
-
-```bash
 npm run dev
 ```
+
+Then open [localhost:3000](http://localhost:3000).
+
+## Writing
+
+Each page is an MDX file at `app/<route>/page.mdx`. The About page lives in `app/about/page.mdx`.
